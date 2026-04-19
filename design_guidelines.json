@@ -1,0 +1,141 @@
+{
+  "project_name": "ObsidianVault",
+  "domain": "Enterprise SaaS / Security / Blockchain",
+  "theme": "Dark Mode",
+  "archetype": "Archetype 4: Swiss & High-Contrast (Dark Variant)",
+  "emotional_tone": "Secure, authoritative, immutable, technical, trustworthy, command-center precision",
+  "design_philosophy": "Functional minimalism. Color is used exclusively for function (status, alerts, actions) against a stark black/grey structural foundation. Layouts prioritize data density and scanability.",
+  "colors": {
+    "background": {
+      "default": "bg-zinc-950",
+      "surface": "bg-zinc-900",
+      "surface_hover": "bg-zinc-800",
+      "overlay": "bg-black/80"
+    },
+    "text": {
+      "primary": "text-zinc-50",
+      "secondary": "text-zinc-400",
+      "tertiary": "text-zinc-500",
+      "disabled": "text-zinc-600"
+    },
+    "border": {
+      "default": "border-zinc-800",
+      "focus": "border-blue-500",
+      "subtle": "border-zinc-800/50"
+    },
+    "brand": {
+      "primary": "bg-blue-600",
+      "primary_hover": "bg-blue-500",
+      "primary_text": "text-blue-500"
+    },
+    "status": {
+      "success": "text-emerald-500 bg-emerald-500/10 border-emerald-500/20",
+      "warning": "text-yellow-500 bg-yellow-500/10 border-yellow-500/20",
+      "destructive": "text-red-500 bg-red-500/10 border-red-500/20",
+      "info": "text-blue-500 bg-blue-500/10 border-blue-500/20"
+    }
+  },
+  "typography": {
+    "heading_font": "IBM Plex Mono",
+    "body_font": "IBM Plex Sans",
+    "font_weights": {
+      "light": "font-light",
+      "normal": "font-normal",
+      "medium": "font-medium",
+      "semibold": "font-semibold",
+      "bold": "font-bold"
+    },
+    "scales": {
+      "h1": "text-4xl sm:text-5xl tracking-tighter leading-none",
+      "h2": "text-2xl sm:text-3xl tracking-tight leading-none",
+      "h3": "text-xl sm:text-2xl tracking-tight",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold text-zinc-500"
+    }
+  },
+  "spacing_and_layout": {
+    "spacing_scale": "Tailwind standard (p-4, p-6, p-8, p-12). Generous internal padding (p-6 or p-8) for bounded containers.",
+    "bento_grid": {
+      "mode": "MODE B: The 'Control Room' Grid",
+      "columns": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+      "gap": "gap-4 md:gap-6",
+      "rules": "Ensure every pixel is utilized. Stretch children using h-full to match neighbors. No jagged bottoms."
+    },
+    "surface_strategy": "GRID BORDERS (The 'Technical' Look). Expose the skeleton. Use border-collapse style layouts for lists/tables, and sharp 1px borders for cards. No drop shadows, purely 1px solid borders for definition.",
+    "border_radius": "rounded-none (Sharp edges to reflect the 'Obsidian' stone and rigid security constraints)"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-blue-600 hover:bg-blue-500 text-white rounded-none px-6 py-2 font-medium transition-colors",
+      "secondary": "bg-transparent border border-zinc-700 hover:border-zinc-500 text-zinc-100 rounded-none px-6 py-2 transition-colors",
+      "ghost": "bg-transparent hover:bg-zinc-900 text-zinc-300 hover:text-white rounded-none px-4 py-2 transition-colors",
+      "danger": "bg-red-500/10 hover:bg-red-500/20 text-red-500 border border-red-500/50 rounded-none px-6 py-2 transition-colors"
+    },
+    "cards": {
+      "default": "bg-zinc-950 border border-zinc-800 p-6 rounded-none",
+      "hover": "hover:border-zinc-600 transition-colors"
+    },
+    "inputs": {
+      "default": "bg-zinc-900 border border-zinc-800 text-zinc-100 placeholder:text-zinc-600 rounded-none px-4 py-2 focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-blue-500"
+    },
+    "badges": {
+      "admin": "bg-blue-500/10 text-blue-500 border border-blue-500/20 px-2 py-0.5 text-xs uppercase tracking-wider font-mono",
+      "hr": "bg-purple-500/10 text-purple-400 border border-purple-500/20 px-2 py-0.5 text-xs uppercase tracking-wider font-mono",
+      "manager": "bg-amber-500/10 text-amber-500 border border-amber-500/20 px-2 py-0.5 text-xs uppercase tracking-wider font-mono",
+      "employee": "bg-zinc-800 text-zinc-300 border border-zinc-700 px-2 py-0.5 text-xs uppercase tracking-wider font-mono"
+    },
+    "header": {
+      "style": "Solid background with a hard bottom border. bg-zinc-950 border-b border-zinc-800 sticky top-0 z-50 h-16 flex items-center"
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "Crisp and immediate. Border color changes (e.g., border-zinc-800 to border-zinc-500). No scaling (no hover:-translate-y-1) to maintain the rigid 'Control Room' feel.",
+    "focus_states": "High contrast focus rings. focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-zinc-950.",
+    "transitions": "transition-colors duration-150 ease-in-out for all interactive elements.",
+    "accessibility": "Ensure all interactive elements have data-testid attributes (kebab-case, role-based)."
+  },
+  "assets_and_icons": {
+    "icon_library": "@phosphor-icons/react (Weight: regular or bold for active states, suitable for dense technical dashboards)",
+    "logo_strategy": "Use a Phosphor Icon (e.g., ShieldCheck or Hexagon) sized at 32px with brand color, paired with 'ObsidianVault' text in IBM Plex Mono bold. Do not use generic image placeholders for the logo."
+  },
+  "image_urls": [
+    {
+      "url": "https://images.pexels.com/photos/3612932/pexels-photo-3612932.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Futuristic abstract design with a dark geometric hexagonal pattern",
+      "category": "login_background",
+      "instructions": "Use as a full-cover background image on the MetaMask login page with a heavy bg-zinc-950/80 overlay to ensure the login card and text remain perfectly readable."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1759159347827-de3a54002de7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjBnZW9tZXRyaWMlMjB0ZWNobm9sb2d5JTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzY2MTY5NDh8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Rows of dark cubes with glowing green lines",
+      "category": "blockchain_explorer_header",
+      "instructions": "Use as a subtle header background pattern for the Blockchain Explorer or Ganache Panel sections, overlaid with bg-zinc-950/90."
+    },
+    {
+      "url": "https://images.pexels.com/photos/3778603/pexels-photo-3778603.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Smiling businessman outdoors",
+      "category": "avatar_admin",
+      "instructions": "Use as the avatar for the logged-in Admin or Head Manager in the top right nav."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1707396172424-f3293f788364?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjB1c2VyJTIwYXZhdGFyJTIwcHJvZmlsZXxlbnwwfHx8fDE3NzY2MTY5Mzd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional user avatar",
+      "category": "avatar_employee",
+      "instructions": "Use as an avatar in the Permissions or User Approval Center tables."
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Use standard React and Tailwind CSS. Prefer custom HTML/Tailwind for layouts over generic Shadcn layout wrappers to maintain the 'Grid Borders' brutalist technical aesthetic.",
+    "For interactive components like Select, Dialog, Tables, use Shadcn primitives but customize their Tailwind classes to match the rigid, border-radius-none, high-contrast dark theme defined above.",
+    "MetaMask Login should be the root '/' page. It must be a dedicated, immersive screen with the login_background image (heavily overlaid).",
+    "Once logged in, present a Dashboard shell layout with a fixed sidebar (or topnav) and a main content area using the 'Control Room' grid layout.",
+    "For data tables (Audit Trail, Permissions, Blockchain Explorer), implement strict borders (`border-collapse`, `border-b border-zinc-800`).",
+    "Watermarking preview can be simulated by rendering a text overlay (e.g., 'Wallet Address + Timestamp') on a file placeholder.",
+    "Ensure the Ganache-style blockchain panel visually mimics a technical terminal or ledger, leveraging IBM Plex Mono heavily for hashes and block numbers.",
+    "Do NOT use teal green/blue (#1B93A4) anywhere. Stick to the defined status colors (Emerald for success/confirmed blocks, Blue for primary actions).",
+    "Avoid generic 'Inter' font for headings. Enforce IBM Plex Mono for all headings (h1-h4) and data metrics (wallet addresses, block hashes).",
+    "Add data-testid attributes to all interactive elements for testing compatibility."
+  ]
+}
